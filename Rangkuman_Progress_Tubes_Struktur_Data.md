@@ -44,6 +44,8 @@ DistribusiPaketKurir/
 | 10 | Tidak boleh menggunakan `break` atau `return` di dalam perulangan. |
 | 11 | Setiap subprogram harus memiliki parameter serta I.S. dan F.S. |
 | 12 | Library yang diperbolehkan hanya I/O, string, boolean, dan random. |
+| 13 | Berat paket tidak boleh nol atau negatif. Paket dengan berat minimal 0,1 boleh diterima saat diuji. |
+| 14 | Status, penerima, dan alamat harus berisi teks. |
 
 ## 4. Fungsi yang Sudah Dibuat
 
