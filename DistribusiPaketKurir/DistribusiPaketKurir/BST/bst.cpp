@@ -224,3 +224,47 @@ void tambahPaketTerintegrasi(
         cout << "Paket berhasil ditambahkan.\n";
     }
 }
+
+// I.S. List kurir dan BST tersedia.
+// F.S. Informasi paket dan kurir ditampilkan jika paket ditemukan.
+void lacakPaket(ListKurir L, addressBST root, string noResi) {
+    addressBST B = cariBST(root, noResi);
+    addressKurir K = L.first;
+    bool ditemukan = false;
+
+    if (B == nullptr) {
+        cout << "Paket tidak ditemukan.\n";
+    } else {
+        while (K != nullptr && !ditemukan) {
+            addressPaket P = K->firstPaket;
+
+            while (P != nullptr && !ditemukan) {
+                if (P == B->info) {
+                    cout << "\n=== HASIL PELACAKAN PAKET ===\n";
+                    cout << "No Resi   : " << P->info.noResi << endl;
+                    cout << "Penerima  : " << P->info.penerima << endl;
+                    cout << "Alamat    : " << P->info.alamat << endl;
+                    cout << "Berat     : " << P->info.berat << " kg" << endl;
+                    cout << "Status    : " << P->info.status << endl;
+
+                    cout << "\n=== INFORMASI KURIR ===\n";
+                    cout << "ID Kurir  : " << K->info.id << endl;
+                    cout << "Nama      : " << K->info.nama << endl;
+                    cout << "Wilayah   : " << K->info.wilayah << endl;
+
+                    ditemukan = true;
+                } else {
+                    P = P->next;
+                }
+            }
+
+            if (!ditemukan) {
+                K = K->next;
+            }
+        }
+
+        if (!ditemukan) {
+            cout << "Data kurir untuk paket tidak ditemukan.\n";
+        }
+    }
+}
