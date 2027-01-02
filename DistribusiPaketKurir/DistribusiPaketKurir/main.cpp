@@ -44,21 +44,29 @@ int main() {
 
     tambahPaketTerintegrasi(L, root, "K001", dataPaket);
 
-     // Melacak paket berdasarkan nomor resi
-    lacakPaket(L, root, "PKT002");
+    // Mengubah status paket
+    ubahStatusPaketTerintegrasi(
+        root,
+        L,
+        "PKT002",
+        "Diterima"
+    );
+
+    // Melacak paket berdasarkan nomor resi
+    lacakPaket(L, root, "PKT001");
 
     // Menampilkan data kurir
     tampilKurir(L);
 
     // Menghapus paket dari BST dan MLL
-   hapusPaketTerintegrasi(root, L, "PKT001");
+    // hapusPaketTerintegrasi(root, L, "PKT001");
 
     // Menampilkan paket setelah penghapusan
     cout << "\n=== DAFTAR PAKET KURIR ===\n";
     tampilPaket(P->firstPaket);
 
     // Mencari paket melalui BST
-    cari = cariBST(root, "PKT002");
+    cari = cariBST(root, "PKT001");
 
     if (cari != nullptr) {
         hasil = cari->info;
