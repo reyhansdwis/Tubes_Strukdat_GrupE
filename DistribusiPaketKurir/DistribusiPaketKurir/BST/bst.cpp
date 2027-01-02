@@ -184,20 +184,34 @@ addressBST hapusBST(addressBST root, string noResi) {
 }
 
 
- // I.S. BST dan daftar paket tersedia.
-// F.S. Paket dihapus dari BST dan MLL jika ditemukan.
 void hapusPaketTerintegrasi(
     addressBST &root,
-    addressPaket &firstPaket,
+    ListKurir &L,
     string noResi
 ) {
-    addressPaket P = cariPaket(firstPaket, noResi);
+    addressBST B = cariBST(root, noResi);
+    addressKurir K = L.first;
+    bool ditemukan = false;
 
-    if (P != nullptr) {
-        root = hapusBST(root, noResi);
-        hapusPaket(firstPaket, noResi);
-    } else {
+    if (B == nullptr) {
         cout << "Paket tidak ditemukan.\n";
+    } else {
+        while (K != nullptr && !ditemukan) {
+            addressPaket P = cariPaket(K->firstPaket, noResi);
+
+            if (P == B->info) {
+                root = hapusBST(root, noResi);
+                hapusPaket(K->firstPaket, noResi);
+
+                ditemukan = true;
+            } else {
+                K = K->next;
+            }
+        }
+
+        if (!ditemukan) {
+            cout << "Data paket tidak ditemukan di MLL.\n";
+        }
     }
 }
 
