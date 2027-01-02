@@ -108,6 +108,8 @@ DistribusiPaketKurir/
 | 13 | Pelacakan paket | Berhasil | Paket berhasil dicari melalui BST dan informasi kurir berhasil ditampilkan melalui MLL. |
 | 14 | Mengubah status paket | Berhasil | Status paket berhasil diubah menjadi Diterima. |
 | 15 | Penghapusan otomatis paket | Berhasil | Paket dengan status Diterima otomatis dihapus dari MLL dan BST. |
+| 16 | Validasi berat paket | Berhasil | Paket dengan berat 0 kg ditolak oleh sistem. |
+| 17 | Validasi data wajib paket | Berhasil | Paket ditolak ketika penerima, alamat, atau status kosong. |
 
 **Catatan pengujian:** Pengujian BST sejauh ini menggunakan satu node tersisa setelah penghapusan PKT001. Pengujian dengan beberapa node dan berbagai kondisi 
 percabangan masih perlu dilakukan.
