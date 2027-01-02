@@ -184,6 +184,8 @@ addressBST hapusBST(addressBST root, string noResi) {
 }
 
 
+// I.S. BST dan list kurir tersedia.
+// F.S. Paket dihapus dari BST dan MLL jika ditemukan.
 void hapusPaketTerintegrasi(
     addressBST &root,
     ListKurir &L,
@@ -279,6 +281,38 @@ void lacakPaket(ListKurir L, addressBST root, string noResi) {
 
         if (!ditemukan) {
             cout << "Data kurir untuk paket tidak ditemukan.\n";
+        }
+    }
+}
+
+// I.S. BST dan list kurir tersedia.
+// F.S. Status paket berubah sesuai input.
+// Jika status Diterima, paket dihapus dari MLL dan BST.
+void ubahStatusPaketTerintegrasi(
+    addressBST &root,
+    ListKurir &L,
+    string noResi,
+    string statusBaru
+) {
+    addressBST B = cariBST(root, noResi);
+
+    if (B == nullptr) {
+        cout << "Paket tidak ditemukan.\n";
+    } else if (
+        statusBaru != "Diproses" &&
+        statusBaru != "Dikirim" &&
+        statusBaru != "Diterima"
+    ) {
+        cout << "Status tidak valid.\n";
+    } else {
+        B->info->info.status = statusBaru;
+
+        if (statusBaru == "Diterima") {
+            cout << "Status paket berhasil diubah menjadi Diterima.\n";
+            hapusPaketTerintegrasi(root, L, noResi);
+        } else {
+            cout << "Status paket berhasil diubah menjadi "
+                 << statusBaru << ".\n";
         }
     }
 }
