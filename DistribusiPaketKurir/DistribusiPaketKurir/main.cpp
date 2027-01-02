@@ -44,6 +44,9 @@ int main() {
 
     tambahPaketTerintegrasi(L, root, "K001", dataPaket);
 
+     // Melacak paket berdasarkan nomor resi
+    lacakPaket(L, root, "PKT002");
+
     // Menampilkan data kurir
     tampilKurir(L);
 
