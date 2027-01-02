@@ -31,7 +31,7 @@ void lacakPaket(ListKurir L, addressBST root, string noResi);
 
 void hapusPaketTerintegrasi(
     addressBST &root,
-    addressPaket &firstPaket,
+    ListKurir &L,
     string noResi
 );
 
