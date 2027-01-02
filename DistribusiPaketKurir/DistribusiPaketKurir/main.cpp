@@ -30,7 +30,7 @@ int main() {
     dataPaket.noResi = "PKT001";
     dataPaket.penerima = "Budi";
     dataPaket.alamat = "Surabaya";
-    dataPaket.berat = 2.5;
+    dataPaket.berat = 1.5;
     dataPaket.status = "Diproses";
 
     tambahPaketTerintegrasi(L, root, "K001", dataPaket);
@@ -39,7 +39,7 @@ int main() {
     dataPaket.noResi = "PKT002";
     dataPaket.penerima = "Sinta";
     dataPaket.alamat = "Surabaya";
-    dataPaket.berat = 1.5;
+    dataPaket.berat = 0.1;
     dataPaket.status = "Dikirim";
 
     tambahPaketTerintegrasi(L, root, "K001", dataPaket);
