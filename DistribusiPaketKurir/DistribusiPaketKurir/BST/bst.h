@@ -41,5 +41,12 @@ void tambahPaketTerintegrasi(
     string idKurir,
     infotypePaket data
 );
+
+void ubahStatusPaketTerintegrasi(
+    addressBST &root,
+    ListKurir &L,
+    string noResi,
+    string statusBaru
+);
     
 #endif
