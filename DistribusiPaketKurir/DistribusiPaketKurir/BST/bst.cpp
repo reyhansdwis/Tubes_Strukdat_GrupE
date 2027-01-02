@@ -217,8 +217,10 @@ void hapusPaketTerintegrasi(
     }
 }
 
-// I.S. List kurir dan BST tersedia.
-// F.S. Paket ditambahkan ke MLL dan BST jika data valid.
+
+// I.S. List kurir dan BST tersedia, serta data paket diberikan.
+// F.S. Paket ditambahkan ke MLL dan BST jika seluruh data valid.
+
 void tambahPaketTerintegrasi(
     ListKurir &L,
     addressBST &root,
@@ -227,7 +229,15 @@ void tambahPaketTerintegrasi(
 ) {
     addressKurir K = cariKurir(L, idKurir);
 
-    if (K == nullptr) {
+    if (data.berat < 0.1) {
+        cout << "Berat paket minimal 0,1 kg.\n";
+    } else if (
+        data.penerima.find_first_not_of(" \t\n") == string::npos ||
+        data.alamat.find_first_not_of(" \t\n") == string::npos ||
+        data.status.find_first_not_of(" \t\n") == string::npos
+    ) {
+        cout << "Penerima, alamat, dan status wajib diisi.\n";
+    } else if (K == nullptr) {
         cout << "Kurir tidak ditemukan.\n";
     } else if (cariBST(root, data.noResi) != nullptr) {
         cout << "Nomor resi sudah digunakan.\n";
@@ -240,6 +250,7 @@ void tambahPaketTerintegrasi(
         cout << "Paket berhasil ditambahkan.\n";
     }
 }
+
 
 // I.S. List kurir dan BST tersedia.
 // F.S. Informasi paket dan kurir ditampilkan jika paket ditemukan.
