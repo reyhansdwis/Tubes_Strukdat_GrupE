@@ -110,6 +110,9 @@ DistribusiPaketKurir/
 | 15 | Penghapusan otomatis paket | Berhasil | Paket dengan status Diterima otomatis dihapus dari MLL dan BST. |
 | 16 | Validasi berat paket | Berhasil | Paket dengan berat 0 kg ditolak oleh sistem. |
 | 17 | Validasi data wajib paket | Berhasil | Paket ditolak ketika penerima, alamat, atau status kosong. |
+| 18 | Memindahkan paket antar-kurir | Berhasil | Paket berhasil dipindahkan dari K001 ke K002 dalam wilayah yang sama. |
+| 19 | Menjaga integrasi MLL dan BST saat pemindahan | Berhasil | Paket tetap dapat dicari melalui BST setelah dipindahkan. |
+| 20 | Memperbarui informasi kurir paket | Berhasil | Pelacakan menampilkan kurir tujuan setelah paket dipindahkan. |
 
 **Catatan pengujian:** Pengujian BST sejauh ini menggunakan satu node tersisa setelah penghapusan PKT001. Pengujian dengan beberapa node dan berbagai kondisi 
 percabangan masih perlu dilakukan.
@@ -119,9 +122,9 @@ percabangan masih perlu dilakukan.
 | No. | Fitur | Status | Keterangan |
 |---|---|---|---|
 | 1 | Melacak paket berdasarkan nomor resi melalui BST dan menampilkan informasi kurir | Sebagian | Pencarian dan informasi paket sudah berjalan, tetapi informasi kurir belum ditampilkan otomatis. |
-| 2 | Mengubah status paket menjadi Diproses, Dikirim, atau Diterima | Berhasil | Belum dibuat. |
-| 3 | Menghapus paket dari daftar kurir ketika statusnya Diterima | Berhasil | Belum dibuat. |
-| 4 | Memindahkan paket dari kurir yang tidak tersedia ke kurir lain di wilayah yang sama | Belum | Belum dibuat. |
+| 2 | Mengubah status paket menjadi Diproses, Dikirim, atau Diterima | Berhasil | Status paket dapat diubah melalui BST. |
+| 3 | Menghapus paket dari daftar kurir ketika statusnya Diterima | Berhasil | Paket otomatis dihapus dari MLL dan BST ketika status menjadi Diterima. |
+| 4 | Memindahkan paket dari kurir yang tidak tersedia ke kurir lain di wilayah yang sama | Berhasil | Paket dipindahkan tanpa mengubah node BST. |
 | 5 | Menampilkan kurir dengan total berat paket terbesar | Belum | Belum dibuat. |
 
 ## 7. Rencana Pengerjaan Selanjutnya
