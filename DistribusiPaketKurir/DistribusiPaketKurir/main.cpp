@@ -51,7 +51,7 @@ int main() {
     tampilKurir(L);
 
     // Menghapus paket dari BST dan MLL
-    hapusPaketTerintegrasi(root, P->firstPaket, "PKT001");
+   hapusPaketTerintegrasi(root, L, "PKT001");
 
     // Menampilkan paket setelah penghapusan
     cout << "\n=== DAFTAR PAKET KURIR ===\n";
