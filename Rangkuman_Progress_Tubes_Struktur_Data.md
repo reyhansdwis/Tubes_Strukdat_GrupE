@@ -106,6 +106,8 @@ DistribusiPaketKurir/
 | 11 | Menghitung tinggi BST | Berhasil diuji | Tinggi BST berhasil ditampilkan. |
 | 12 | Mencari nilai minimum dan maksimum | Berhasil diuji | Nomor resi minimum dan maksimum berhasil ditampilkan. |
 | 13 | Pelacakan paket | Berhasil | Paket berhasil dicari melalui BST dan informasi kurir berhasil ditampilkan melalui MLL. |
+| 14 | Mengubah status paket | Berhasil | Status paket berhasil diubah menjadi Diterima. |
+| 15 | Penghapusan otomatis paket | Berhasil | Paket dengan status Diterima otomatis dihapus dari MLL dan BST. |
 
 **Catatan pengujian:** Pengujian BST sejauh ini menggunakan satu node tersisa setelah penghapusan PKT001. Pengujian dengan beberapa node dan berbagai kondisi 
 percabangan masih perlu dilakukan.
@@ -115,8 +117,8 @@ percabangan masih perlu dilakukan.
 | No. | Fitur | Status | Keterangan |
 |---|---|---|---|
 | 1 | Melacak paket berdasarkan nomor resi melalui BST dan menampilkan informasi kurir | Sebagian | Pencarian dan informasi paket sudah berjalan, tetapi informasi kurir belum ditampilkan otomatis. |
-| 2 | Mengubah status paket menjadi Diproses, Dikirim, atau Diterima | Belum | Belum dibuat. |
-| 3 | Menghapus paket dari daftar kurir ketika statusnya Diterima | Belum | Belum dibuat. |
+| 2 | Mengubah status paket menjadi Diproses, Dikirim, atau Diterima | Berhasil | Belum dibuat. |
+| 3 | Menghapus paket dari daftar kurir ketika statusnya Diterima | Berhasil | Belum dibuat. |
 | 4 | Memindahkan paket dari kurir yang tidak tersedia ke kurir lain di wilayah yang sama | Belum | Belum dibuat. |
 | 5 | Menampilkan kurir dengan total berat paket terbesar | Belum | Belum dibuat. |
 
