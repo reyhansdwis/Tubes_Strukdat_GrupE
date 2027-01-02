@@ -105,8 +105,10 @@ DistribusiPaketKurir/
 | 10 | Menghitung jumlah node | Berhasil diuji | Jumlah node berhasil ditampilkan. |
 | 11 | Menghitung tinggi BST | Berhasil diuji | Tinggi BST berhasil ditampilkan. |
 | 12 | Mencari nilai minimum dan maksimum | Berhasil diuji | Nomor resi minimum dan maksimum berhasil ditampilkan. |
+| 13 | Pelacakan paket | Berhasil | Paket berhasil dicari melalui BST dan informasi kurir berhasil ditampilkan melalui MLL. |
 
-**Catatan pengujian:** Pengujian BST sejauh ini menggunakan satu node tersisa setelah penghapusan PKT001. Pengujian dengan beberapa node dan berbagai kondisi percabangan masih perlu dilakukan.
+**Catatan pengujian:** Pengujian BST sejauh ini menggunakan satu node tersisa setelah penghapusan PKT001. Pengujian dengan beberapa node dan berbagai kondisi 
+percabangan masih perlu dilakukan.
 
 ## 6. Fitur Khusus dan Progress Pengerjaan
 
