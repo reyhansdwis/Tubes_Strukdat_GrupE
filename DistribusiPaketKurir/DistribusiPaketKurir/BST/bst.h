@@ -27,6 +27,7 @@ string maxBST(addressBST root);
 int tinggiBST(addressBST root);
 int jumlahNodeBST(addressBST root);
 addressBST hapusBST(addressBST root, string noResi);
+void lacakPaket(ListKurir L, addressBST root, string noResi);
 
 void hapusPaketTerintegrasi(
     addressBST &root,
